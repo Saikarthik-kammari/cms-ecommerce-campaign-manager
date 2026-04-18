@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Commerce CMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>MyStore</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="campaign.html">Campaign</a></li>
+        </ul>
+    </nav>
+
+    <section class="banner">
+    <h1 id="bannerTitle">Loading...</h1>
+    <p id="bannerDesc">Loading...</p>
+</section>
+
+<script src="script.js"></script>
+
+<script>
+    console.log("JS Running...");
+
+    let title = localStorage.getItem("bannerTitle");
+    let desc = localStorage.getItem("bannerDesc");
+
+    console.log("Stored:", title, desc);
+
+    if (title) {
+        document.getElementById("bannerTitle").innerText = title;
+    } else {
+        document.getElementById("bannerTitle").innerText = "🔥 Big Sale - 50% OFF";
+    }
+
+    if (desc) {
+        document.getElementById("bannerDesc").innerText = desc;
+    } else {
+        document.getElementById("bannerDesc").innerText = "Limited time offer!";
+    }
+</script>
+</body>
+</html>
